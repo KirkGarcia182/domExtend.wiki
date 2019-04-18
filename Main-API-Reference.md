@@ -4,7 +4,7 @@
 
 This is API reference for manipulating the DOM
 ##
-## addClass(classes)
+## addClass()
 
 ### Description
 
@@ -14,7 +14,7 @@ adds a new class or classes to the element.
 
 ```javascript
 
-   let app = $.byId('app').addClass('class1 class2 class3 class4 class5');
+   let myDiv = $.ce('div').addClass('class1 class2 class3 class4 class5');
 
 ```
 
@@ -26,7 +26,7 @@ A `String` containing the class or classes you want to add to the element, class
 
 The element you just manipulated so you can chain these methods.
 ##
-## appendTo(parentElement)
+## appendTo()
 
 ### Description
 
@@ -49,15 +49,11 @@ A `HTMLElement` where the current element will be added to
 
 The element you just manipulated so you can chain these methods.
 ##
-## attr(attributeName, value)
+## attr()
 
 ### Description
 
-This method can set a single attribute by passing a `String` on all parameters.
-
-This method can also set multiple attributes by passing an [Object Literal](https://www.dyn-web.com/tutorials/object-literal/) in the first parameter. The key should represent the attributeName you want to add and the value will hold the value you want the attribute to have
-
-This method can get a single attribute by passing a `String` containing the attributeName you want to get in the first parameter.
+This method can set and get element attributes
 
 ### Syntax
 
