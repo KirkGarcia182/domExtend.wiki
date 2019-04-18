@@ -7,7 +7,9 @@ These API's is basically just a shortcut or sugarcoat to shorten the time you ne
 Example:
 ```javascript
 
+   // let '$' sign hold the document object globally
    window.$ = document;
+
    // normal way to get an element with a specific id
    let app1 = $.getElementById('app');
    // domExt way to get an element with a specific id
