@@ -3,7 +3,7 @@
 ## Description
 
 This is API reference for manipulating the DOM
-
+##
 ## addClass(classes)
 
 ### Description
@@ -23,7 +23,7 @@ A `String` containing the class or classes you want to add to the element, class
 ### Return Value
 
 The element you just manipulated so you can chain these methods.
-
+##
 ## appendTo(parentElement)
 
 ### Description
