@@ -49,7 +49,7 @@ The element you just manipulated so you can chain these methods.
 
 ### Description
 
-This method can set a single attribute by passing a `String` on all parameter.
+This method can set a single attribute by passing a `String` on all parameters.
 
 This method can also set multiple attributes by passing an [Object Literal](https://www.dyn-web.com/tutorials/object-literal/) in the first parameter. The key should represent the attributeName you want to add and the value will hold the value you want the attribute to have
 
