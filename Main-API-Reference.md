@@ -13,7 +13,9 @@ adds a new class or classes to the element.
 ### Syntax
 
 ```javascript
+
    let app = $.byId('app').addClass('class1 class2 class3 class4 class5');
+
 ```
 
 ### Parameters
@@ -33,8 +35,10 @@ Inserts the element after the last childNode of the parentElement
 ### Syntax
 
 ```javascript
+
    let list = $.ce('ul');
    let listItem = $.ce('li').appendTo(list);
+
 ```
 
 ### Parameters
@@ -73,6 +77,7 @@ This method can get a single attribute by passing a `String` containing the attr
 
    // get attribute value
    let attrValue = element.attr('class');
+
 ```
 
 ### Parameters
@@ -85,4 +90,29 @@ Second parameter is a `String` containing the attribute value you want to set if
 
 The element you just manipulated so you can chain these methods.
 ##
-## appendTo(parentElement)
+## byClass(class)
+
+### Description
+
+Is a shortcut to [getElementsByClassName()](https://developer.mozilla.org/en-US/docs/Web/API/Element/getElementsByClassName). But instead of returning a `HTMLCollection` it will return an array, the reason for this is because this project also extends the Array Prototype to manipulate multiple DOM Elements.
+
+### Syntax
+
+```javascript
+
+   let element = $.byId('menus');
+   element.byClass('menu-buttons');
+
+```
+
+## qsa(selector)
+
+### Description
+
+Is a shortcut to [querySelectorAll()](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll). But instead of returning a `NodeList` it will return an array, the reason for this is because this project also extends the Array Prototype to manipulate multiple DOM Elements.
+
+## qs(selector)
+
+### Description
+
+Is a shortcut to [querySelector()](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector).
