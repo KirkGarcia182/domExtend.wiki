@@ -44,7 +44,7 @@ A `HTMLElement` where the current element will be added to
 ### Return Value
 
 The element you just manipulated so you can chain these methods.
-
+##
 ## attr(attributeName, value)
 
 ### Description
@@ -84,5 +84,5 @@ Second parameter is a `String` containing the attribute value you want to set if
 ### Return Value
 
 The element you just manipulated so you can chain these methods.
-
+##
 ## appendTo(parentElement)
