@@ -16,7 +16,7 @@ Example:
 
 ## ce(elementName)
 
-Is a shortcut to `[createElement()](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)`
+Is a shortcut to [createElement()](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)
 
 ## cdf()
 
