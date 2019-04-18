@@ -8,9 +8,30 @@ Example:
 ```javascript
 
    window.$ = document;
-   let app = $.getElementById('app');
-   let menus = $.getElementsByClassName('menu');
-   let contentParagraphs = $.querySelectorAll('.content p');
+   // normal way to get an element with a specific id
+   let app1 = $.getElementById('app');
+   // domExt way to get an element with a specific id
+   let app2 = $.byId('app');
+
+   // normal way to get an element or elements with a specific class
+   let menus1 = $.getElementsByClassName('menu');
+   // domExt way to get an element or elements with a specific id
+   let menus2 = $.byClass('menu');
+
+   // normal way to get an element or elements using querySelectorAll
+   let contentParagraphs1 = $.querySelectorAll('.content p');
+   // domExt way to get an element or elements using querySelectorAll
+   let contentParagraphs2 = $.qsa('.content p');
+
+   // normal way to create an element
+   let myDiv1 = $.createElement('div');
+   // domExt way to create an element
+   let myDiv2 = $.ce('div');
+
+   // normal way to create a documentFragment
+   let myFragment1 = $.createDocumentFragment();
+   // domExt way to create a documentFragment
+   let myFragment2= $.cdf();
 
 ```
 
