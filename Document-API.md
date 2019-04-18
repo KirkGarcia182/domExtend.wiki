@@ -37,7 +37,7 @@ Example:
 
 ```
 
-## ce(elementName)
+## ce()
 
 ### Description
 
@@ -49,25 +49,25 @@ Is a shortcut to [createElement()](https://developer.mozilla.org/en-US/docs/Web/
 
 Is a shortcut to [createDocumentFragment()](https://developer.mozilla.org/en-US/docs/Web/API/Document/createDocumentFragment)
 
-## byId(id)
+## byId()
 
 ### Description
 
 Is a shortcut to [getElementById()](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById)
 
-## byClass(class)
+## byClass()
 
 ### Description
 
 Is a shortcut to [getElementsByClassName()](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementsByClassName). But instead of returning a `HTMLCollection` it will return an array, the reason for this is because this project also extends the Array Prototype to manipulate multiple DOM Elements.
 
-## qsa(selector)
+## qsa()
 
 ### Description
 
 Is a shortcut to [querySelectorAll()](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll). But instead of returning a `NodeList` it will return an array, the reason for this is because this project also extends the Array Prototype to manipulate multiple DOM Elements.
 
-## qs(selector)
+## qs()
 
 ### Description
 
