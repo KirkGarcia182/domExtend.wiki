@@ -80,13 +80,13 @@ This method can set and get element attributes
 
 First parameter can be a `String` containing the attribute name you want to get or set, or an `Object Literal` containing the attributeName and attributeValue pairs.
 
-Second parameter is a `String` containing the attribute value you want to set if you have passed a `String` on the first parameter. It is **Optional** if you just want to get the attribute value, or you passed an `Object Literal` in the first parameter.
+Second parameter is a `String` containing the attribute value you want to set if you have passed a `String` on the first parameter. It is **Optional** if you just want to get the attribute value, or you passed an `Object Literal` in the first parameter to set multiple attributes
 
 ### Return Value
 
 The element you just manipulated so you can chain these methods.
 ##
-## byClass(class)
+## byClass()
 
 ### Description
 
