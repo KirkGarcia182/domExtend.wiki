@@ -595,10 +595,10 @@ Gets the parent element of the element, you can specify the depth on which how m
 ### Syntax
 
 ```javascript
-element.parent([depth])
+element.parent([depth]);
 ```
 
-### Parameter
+### Parameters
 
 depth **_(Optional)_** - is an `Integer` denoting how many generations of parent element you want to get from the current element. Default value is 1, which means the first generation parent of the current element.
 
@@ -663,8 +663,12 @@ Inserts the element to the first childNode of a parent element.
 ### Syntax
 
 ```javascript
-element.prependTo(node)
+element.prependTo(node);
 ```
+
+### Parameters
+
+node - A `Node` where the current element will be inserted as the first child of.
 
 ### Return Value
 
@@ -703,6 +707,122 @@ The element you just manipulated so you can chain these methods.
 				<li><a>Menu 2</a></li>
 				<li><a>Menu 3</a></li>
 			</ul>
+		*/
+	</script>
+</body>
+</html>
+```
+
+##
+## removeAttr()
+
+### Description
+
+Removes an attribute from an element or multiple attributes from an element which is separated by a white-space
+
+### Syntax
+
+```javascript
+element.removeAttr(attributeNames);
+```
+
+### Parameters
+
+attributeNames - A `String` containing the name or names of the attributes you want to remove, separated by a white-space
+
+### Return Value
+
+The element you just manipulated so you can chain these methods.
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a>Menu 1</a></li>
+				<li><a>Menu 2</a></li>
+				<li><a>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let app = $.byId('app');
+		app.attr({
+			title: 'domExt is the best!',
+			style: 'color: lime',
+			class: 'class1'
+		});
+
+		app.removeAttr('title style class');
+		console.log(app);
+		/* Result 
+			<div id='app'>...</div>
+		*/
+	</script>
+</body>
+</html>
+```
+
+##
+## removeClass()
+
+### Description
+
+Removes single or multiple classes from an element, when denoting multiple classes to be removed, just separate each classNames with a white-space.
+
+### Syntax
+
+```javascript
+element.removeClass(classNames);
+```
+
+### Parameters
+
+classNames - A `String` containing the class name or class names which will be removed, separated by a white-space.
+
+### Return Value
+
+The element you just manipulated so you can chain these methods.
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a>Menu 1</a></li>
+				<li><a>Menu 2</a></li>
+				<li><a>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let app = $.byId('app');
+		app.addClass('class1 class2 class2 class4 class5');
+
+		app.removeClass('class1 class3 class5');
+		console.log(app);
+		/* Result 
+			<div id='app' class='class2 class4'>...</div>
 		*/
 	</script>
 </body>
