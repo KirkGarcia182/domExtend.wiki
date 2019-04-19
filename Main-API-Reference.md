@@ -84,45 +84,43 @@ The element you just manipulated so you can chain these methods.
 ### Example
 
 ```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul>
+				<li><a href="">Menu 1</a></li>
+				<li><a href="">Menu 2</a></li>
+				<li><a href="">Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
 
-	<!DOCTYPE html>
-	<html>
-	<head>
-		<title>domExt Examples</title>
-	</head>
-	<body>
-		<div id="app">
+		let menus = $.qs('.menus ul');
+		let menuLi = $.ce('li').appendTo(menus);
+		let menuLink = $.ce('a').html('Menu 4').appendTo(menuLi);
+		
+		console.log(menus);
+		/* Result
 			<div class="menus">
 				<ul>
 					<li><a href="">Menu 1</a></li>
 					<li><a href="">Menu 2</a></li>
 					<li><a href="">Menu 3</a></li>
+					<li><a href="">Menu 4</a></li>
 				</ul>
 			</div>
-		</div>
-		<script type="text/javascript" src="domExt.js"></script>
-		<script type="text/javascript">
-			window.$ = document;
-
-			let menus = $.qs('.menus ul');
-			let menuLi = $.ce('li').appendTo(menus);
-			let menuLink = $.ce('a').html('Menu 4').appendTo(menuLi);
-			
-			console.log(menus);
-			/* Result
-				<div class="menus">
-					<ul>
-						<li><a href="">Menu 1</a></li>
-						<li><a href="">Menu 2</a></li>
-						<li><a href="">Menu 3</a></li>
-						<li><a href="">Menu 4</a></li>
-					</ul>
-				</div>
-			*/
-		</script>
-	</body>
-	</html>
-
+		*/
+	</script>
+</body>
+</html>
 ```
 
 ##
