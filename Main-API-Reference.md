@@ -536,6 +536,42 @@ If you're setting the element's innerHTML then it will return the element you ju
 </html>
 ```
 
+##
+## on()
+
+### Description
+
+Adds an Event Listener to an element and calls the callbackFunction whenever the specified event is delivered to the element.
+
+### Syntax
+
+```javascript
+element.on(eventName, callbackFunction, [options, propagate]);
+```
+
+### Parameters
+
+eventName - A case-sensitive string representing the [event type](https://developer.mozilla.org/en-US/docs/Web/Events) to listen for.
+callbackFunction - this function will be called whenever the specified event is delivered to the element.
+options **_(Optional)_** - An options object that specifies characteristics about the event listener. The available options are:
+- capture - A `Boolean` indicating that events of this type will be dispatched to the registered listener before being dispatched to any EventTarget beneath it in the DOM tree. [Event Capturing and Bubbling Explained](https://www.sitepoint.com/event-bubbling-javascript/)
+- once - A `Boolean` indicating that the listener should be invoked at most once after being added. If true, the listener would be automatically removed when invoked.
+- passive - A `Boolean` which, if true, indicates that the function specified by listener will never call preventDefault(). If a passive listener does call preventDefault(), the user agent will do nothing other than generate a console warning
+
+Options can also be a `Boolean` indicating whether the event will use a capture method for dispatching events. The options default value is `false`
+
+- propagate **_(Optional)_** - A `Boolean` which indicates whether the event will dispatch/trigger any other events from other elements during it's event propagation. It's default value is `true`.
+
+### Return Value
+
+The element you just manipulated so you can chain these methods.
+
+### Example
+
+```html
+
+```
+
 
 
 ## qsa()
