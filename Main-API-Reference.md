@@ -145,7 +145,7 @@ element.attr({
 
 attributeName - can be a `String` containing the attribute name you want to get or set, or an `Object Literal` containing the attributeName and attributeValue pairs.
 
-attributeValue (Optional) - a `String` containing the attribute value you want to set if you have passed a `String` on the attributeName parameter.
+attributeValue **(Optional)** - a `String` containing the attribute value you want to set if you have passed a `String` on the attributeName parameter.
 
 ### Return Value
 
