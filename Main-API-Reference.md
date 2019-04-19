@@ -127,18 +127,18 @@ This method can set and get element attributes
 ### Syntax
 
 ```javascript
-   // get the attribute value of the element
-   element.attr(attributeName);
+// get the attribute value of the element
+element.attr(attributeName);
 
-   // set a single attribute to an element
-   element.attr(attributeName, attributeValue);
+// set a single attribute to an element
+element.attr(attributeName, attributeValue);
 
-   // set multiple attributes to an element
-   element.attr({
-      attributeName1: attributeValue1,
-      attributeName2: attributeValue2,
-      attributeName3: attributeValue3,
-   });
+// set multiple attributes to an element
+element.attr({
+   attributeName1: attributeValue1,
+   attributeName2: attributeValue2,
+   attributeName3: attributeValue3,
+});
 ```
 
 ### Parameters
