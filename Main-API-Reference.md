@@ -250,6 +250,7 @@ element.byClass(className);
 </html>
 ```
 
+##
 ## clone()
 
 ### Description
@@ -295,6 +296,7 @@ element.clone([deep]);
 </html>
 ```
 
+##
 ## changeClass()
 
 ### Description
@@ -306,6 +308,10 @@ Is a shortcut to [classList.replace()](https://developer.mozilla.org/en-US/docs/
 ```javascript
 element.changeClass(from, to);
 ```
+
+### Return Value
+
+The element you just manipulated so you can chain these methods.
 
 ### Example
 
@@ -340,6 +346,7 @@ element.changeClass(from, to);
 </html>
 ```
 
+##
 ## css()
 
 ### Description
@@ -359,6 +366,10 @@ element.css({
    styleName3: styleValue3
 });
 ```
+
+### Return Value
+
+The element you just manipulated so you can chain these methods.
 
 ### Example
 
