@@ -209,25 +209,279 @@ The element you just manipulated so you can chain these methods.
 
 ### Description
 
-Is a shortcut to [getElementsByClassName()](https://developer.mozilla.org/en-US/docs/Web/API/Element/getElementsByClassName). But instead of returning a `HTMLCollection` it will return an array, the reason for this is because this project also extends the Array Prototype to manipulate multiple DOM Elements.
+Is a shortcut to [getElementsByClassName()](https://developer.mozilla.org/en-US/docs/Web/API/Element/getElementsByClassName).
 
 ### Syntax
 
 ```javascript
-
-   let element = $.byId('menus');
-   element.byClass('menu-buttons');
-
+element.byClass(className);
 ```
+
+### Examples
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a class='menuLink'>Menu 1</a></li>
+				<li><a class='menuLink'>Menu 2</a></li>
+				<li><a class='menuLink'>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let app = $.byId('app');
+		let menuLinks = app.byClass('menuLink');
+		console.log(menuLinks);
+		/* Result
+			HTMLCollection(3) [a.menuLink, a.menuLink, a.menuLink]
+		*/
+	</script>
+</body>
+</html>
+```
+
+## clone()
+
+### Description
+
+Is a shortcut to [cloneNode()](https://developer.mozilla.org/en-US/docs/Web/API/Node/cloneNode).
+
+### Syntax
+
+```javascript
+element.clone([deep]);
+```
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a class='menuLink'>Menu 1</a></li>
+				<li><a class='menuLink'>Menu 2</a></li>
+				<li><a class='menuLink'>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let firstMenuLink = $.qs('.menuLink');
+		let clonedLink = firstMenuLink.clone();
+		console.log(clonedLink);
+		/* Result
+			<a class='menuLink'>Menu 1</a>
+		*/
+	</script>
+</body>
+</html>
+```
+
+## changeClass()
+
+### Description
+
+Is a shortcut to [classList.replace()](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList#Methods).
+
+### Syntax
+
+```javascript
+element.changeClass(from, to);
+```
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a class='menuLink'>Menu 1</a></li>
+				<li><a class='menuLink'>Menu 2</a></li>
+				<li><a class='menuLink'>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let firstMenuLink = $.qs('.menuLink');
+		firstMenuLink.changeClass('menuLink', 'newLink');
+		console.log(firstMenuLink);
+		/* Result
+			<a class='newLink'>Menu 1</a>
+		*/
+	</script>
+</body>
+</html>
+```
+
+## css()
+
+### Description
+
+Sets a single or multiple styles to an element
+
+### Syntax
+
+```javascript
+// set a single style to an element
+element.css(styleName, styleValue);
+
+// set multiple styles to an element
+element.css({
+   styleName1: styleValue1,
+   styleName2: styleValue2,
+   styleName3: styleValue3
+});
+```
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a class='menuLink'>Menu 1</a></li>
+				<li><a class='menuLink'>Menu 2</a></li>
+				<li><a class='menuLink'>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let app = $.byId('app');
+		// set a single style to an element
+		app.css('color','lime');
+		console.log(app);
+		/* Result
+			<div id="app" style='color: lime'>
+		*/
+
+		// set multiple styles to an element
+		app.css({
+			backgroundColor: 'pink',
+			fontSize: '21px',
+			fontWeight: 'bold',
+			width: '100px',
+			height: '150px'
+		});
+		console.log(app);
+		/* Result
+			<div id="app" style='color: lime; background-color: pink, font-size: 21px, font-weight: bold, width: 100px, height: 150px'>
+		*/
+	</script>
+</body>
+</html>
+```
+
 
 ## qsa()
 
 ### Description
 
-Is a shortcut to [querySelectorAll()](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelectorAll). But instead of returning a `NodeList` it will return an array, the reason for this is because this project also extends the Array Prototype to manipulate multiple DOM Elements.
+Is a shortcut to [querySelectorAll()](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelectorAll).
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a class='menuLink'>Menu 1</a></li>
+				<li><a class='menuLink'>Menu 2</a></li>
+				<li><a class='menuLink'>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let app = $.byId('app');
+		let menuLinks = app.qsa('.menuLink');
+		console.log(menuLinks);
+		/* Result
+			NodeList(3) [a.menuLink, a.menuLink, a.menuLink]
+		*/
+	</script>
+</body>
+</html>
+```
 
 ## qs(selector)
 
 ### Description
 
 Is a shortcut to [querySelector()](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelector).
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a class='menuLink'>Menu 1</a></li>
+				<li><a class='menuLink'>Menu 2</a></li>
+				<li><a class='menuLink'>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let app = $.byId('app');
+		let firstMenuLink = app.qs('.menuLink');
+		console.log(firstMenuLink);
+		/* Result
+			<a class='menuLink'>Menu 1</a>
+		*/
+	</script>
+</body>
+</html>
+```
