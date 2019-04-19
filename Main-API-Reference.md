@@ -14,17 +14,50 @@ adds a new class or classes to the element.
 
 ```javascript
 
-   let myDiv = $.ce('div').addClass('class1 class2 class3 class4 class5');
+   addClass(classes);
 
 ```
 
 ### Parameters
 
-A `String` containing the class or classes you want to add to the element, classes should be separated by a white space
+classes - A `String` containing the class or classes you want to add to the element, classes should be separated by a white space
 
 ### Return Value
 
 The element you just manipulated so you can chain these methods.
+
+## Example
+
+```html
+
+	<!DOCTYPE html>
+	<html>
+	<head>
+		<title>domExt Examples</title>
+	</head>
+	<body>
+		<div id="app">
+			<div class="menus">
+				<ul>
+					<li><a href="">Menu 1</a></li>
+					<li><a href="">Menu 2</a></li>
+					<li><a href="">Menu 3</a></li>
+				</ul>
+			</div>
+		</div>
+		<script type="text/javascript" src="domExt.js"></script>
+		<script type="text/javascript">
+			window.$ = document;
+
+			let app = $.byId('app');
+			app.addClass('class1 class2 class3');
+			console.log(app); // result would be <div id='app' class='class1 class2 class3'>
+		</script>
+	</body>
+	</html>
+
+```
+
 ##
 ## appendTo()
 
@@ -36,18 +69,62 @@ Inserts the element after the last childNode of the parentElement
 
 ```javascript
 
-   let list = $.ce('ul');
-   let listItem = $.ce('li').appendTo(list);
+   appendTo(node);
 
 ```
 
 ### Parameters
 
-A `HTMLElement` where the current element will be added to
+node - A `Node` where the current element will be added to
 
 ### Return Value
 
 The element you just manipulated so you can chain these methods.
+
+### Example
+
+```html
+
+	<!DOCTYPE html>
+	<html>
+	<head>
+		<title>domExt Examples</title>
+	</head>
+	<body>
+		<div id="app">
+			<div class="menus">
+				<ul>
+					<li><a href="">Menu 1</a></li>
+					<li><a href="">Menu 2</a></li>
+					<li><a href="">Menu 3</a></li>
+				</ul>
+			</div>
+		</div>
+		<script type="text/javascript" src="domExt.js"></script>
+		<script type="text/javascript">
+			window.$ = document;
+
+			let menus = $.qs('.menus ul');
+			let menuLi = $.ce('li').appendTo(menus);
+			let menuLink = $.ce('a').html('Menu 4').appendTo(menuLi);
+			
+			console.log(menus);
+			/* Result
+				<div class="menus">
+					<ul>
+						<li><a href="">Menu 1</a></li>
+						<li><a href="">Menu 2</a></li>
+						<li><a href="">Menu 3</a></li>
+						<li><a href="">Menu 4</a></li>
+					</ul>
+				</div>
+			*/
+		</script>
+	</body>
+	</html>
+
+```
+
 ##
 ## attr()
 
@@ -101,14 +178,14 @@ Is a shortcut to [getElementsByClassName()](https://developer.mozilla.org/en-US/
 
 ```
 
-## qsa(selector)
+## qsa()
 
 ### Description
 
-Is a shortcut to [querySelectorAll()](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll). But instead of returning a `NodeList` it will return an array, the reason for this is because this project also extends the Array Prototype to manipulate multiple DOM Elements.
+Is a shortcut to [querySelectorAll()](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelectorAll). But instead of returning a `NodeList` it will return an array, the reason for this is because this project also extends the Array Prototype to manipulate multiple DOM Elements.
 
 ## qs(selector)
 
 ### Description
 
-Is a shortcut to [querySelector()](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector).
+Is a shortcut to [querySelector()](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelector).
