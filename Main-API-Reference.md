@@ -541,26 +541,13 @@ If you're setting the element's innerHTML then it will return the element you ju
 
 ### Description
 
-Adds an Event Listener to an element and calls the callbackFunction whenever the specified event is delivered to the element.
+Is a shortcut to [addEventListener()](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener).
 
 ### Syntax
 
 ```javascript
-element.on(eventName, callbackFunction, [options, propagate]);
+element.on(type, listener[, options]);
 ```
-
-### Parameters
-
-eventName - A case-sensitive string representing the [event type](https://developer.mozilla.org/en-US/docs/Web/Events) to listen for.
-callbackFunction - this function will be called whenever the specified event is delivered to the element.
-options **_(Optional)_** - An options object that specifies characteristics about the event listener. The available options are:
-- capture - A `Boolean` indicating that events of this type will be dispatched to the registered listener before being dispatched to any EventTarget beneath it in the DOM tree. [Event Capturing and Bubbling Explained](https://www.sitepoint.com/event-bubbling-javascript/)
-- once - A `Boolean` indicating that the listener should be invoked at most once after being added. If true, the listener would be automatically removed when invoked.
-- passive - A `Boolean` which, if true, indicates that the function specified by listener will never call preventDefault(). If a passive listener does call preventDefault(), the user agent will do nothing other than generate a console warning
-
-Options can also be a `Boolean` indicating whether the event will use a capture method for dispatching events. The options default value is `false`
-
-- propagate **_(Optional)_** - A `Boolean` which indicates whether the event will dispatch/trigger any other events from other elements during it's event propagation. It's default value is `true`.
 
 ### Return Value
 
@@ -569,7 +556,157 @@ The element you just manipulated so you can chain these methods.
 ### Example
 
 ```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a class='menuLink'>Menu 1</a></li>
+				<li><a class='menuLink'>Menu 2</a></li>
+				<li><a class='menuLink'>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
 
+		let link = $.qs('.menuLink');
+		link.on('click', e => console.log('Menu 1 clicked!'));
+		/* Result
+			Menu 1 clicked!
+		*/		
+	</script>
+</body>
+</html>
+```
+
+##
+## parent()
+
+### Description
+
+Gets the parent element of the element, you can specify the depth on which how many generations of parent element you want to get from the current element. The highest parent you can get is [document](https://developer.mozilla.org/en-US/docs/Web/API/Document_object_model/Using_the_W3C_DOM_Level_1_Core) because document doesn't have any parent.
+
+### Syntax
+
+```javascript
+element.parent([depth])
+```
+
+### Parameter
+
+depth **_(Optional)_** - is an `Integer` denoting how many generations of parent element you want to get from the current element. Default value is 1, which means the first generation parent of the current element.
+
+### Return Value
+
+The parent element denoted by the depth or the document, the highest parent in the DOM
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a class='menuLink'>Menu 1</a></li>
+				<li><a class='menuLink'>Menu 2</a></li>
+				<li><a class='menuLink'>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let link = $.byId('app');
+		console.log(app.parent());
+		/* Result
+			<body>...<body>
+		*/
+
+		console.log(app.parent(1));
+		/* Result
+			<body>...<body>
+		*/
+
+		console.log(app.parent(2));
+		/* Result
+			<html>...<html>
+		*/
+
+		console.log(app.parent(9999999999));
+		/* Result
+			#document
+		*/
+	</script>
+</body>
+</html>
+```
+
+##
+## prependTo()
+
+### Description
+
+Inserts the element to the first childNode of a parent element.
+
+### Syntax
+
+```javascript
+element.prependTo(node)
+```
+
+### Return Value
+
+The element you just manipulated so you can chain these methods.
+
+### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>domExt Examples</title>
+</head>
+<body>
+	<div id="app">
+		<div class="menus">
+			<ul id='menuList'>
+				<li><a>Menu 1</a></li>
+				<li><a>Menu 2</a></li>
+				<li><a>Menu 3</a></li>
+			</ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="domExt.js"></script>
+	<script type="text/javascript">
+		window.$ = document;
+
+		let menuList = $.byId('menuList');
+		let menuLi = $.ce('li');
+		let menuLink = $.ce('a').html('Menu 4').prependTo(menuLi);
+		console.log(menuList); 
+		/* Result 
+			<ul id='menuList'>
+				<li><a>Menu 4</a></li>
+				<li><a>Menu 1</a></li>
+				<li><a>Menu 2</a></li>
+				<li><a>Menu 3</a></li>
+			</ul>
+		*/
+	</script>
+</body>
+</html>
 ```
 
 
