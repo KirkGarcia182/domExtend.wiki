@@ -13,9 +13,7 @@ adds a new class or classes to the element.
 ### Syntax
 
 ```javascript
-
-   element.addClass(classes);
-
+element.addClass(classes);
 ```
 
 ### Parameters
@@ -69,9 +67,7 @@ Inserts the element after the last childNode of the parentElement
 ### Syntax
 
 ```javascript
-
-   element.appendTo(node);
-
+element.appendTo(node);
 ```
 
 ### Parameters
