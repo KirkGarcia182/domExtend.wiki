@@ -158,6 +158,7 @@ collection.appendTo(node, clone);
 ### Parameters
 
 node - A `Node` where the elements within the collection will be added to
+
 clone **_(Optional)_** - A `Boolean` that will determine whether the appended elements shall be cloned in order to preserve the elements current position. Note: The default value is `false` meaning it will not clone the elements within the collection and thus will **transfer** all the elements within the collection to the new element.
 
 ### Return Value
