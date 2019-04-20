@@ -9,7 +9,7 @@ These set of API's will help you manipulate HTML Elements
 
 ### Description
 
-adds a new class or classes to the element.
+Adds a new class or classes to the element.
 
 ### Syntax
 
@@ -123,7 +123,7 @@ The element you just manipulated so you can chain these methods.
 
 ### Description
 
-This method can set and get element attributes
+Sets and Gets element attributes
 
 ### Syntax
 
