@@ -1208,6 +1208,11 @@ The element you just manipulated so you can chain these methods.
 
 Is a shortcut to [querySelectorAll()](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelectorAll).
 
+### Syntax
+```javascript
+element.qsa(selector);
+```
+
 ### Example
 
 ```html
@@ -1241,11 +1246,17 @@ Is a shortcut to [querySelectorAll()](https://developer.mozilla.org/en-US/docs/W
 </html>
 ```
 
-## qs(selector)
+##
+## qs()
 
 ### Description
 
 Is a shortcut to [querySelector()](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelector).
+
+### Syntax
+```javascript
+element.qs(selector);
+```
 
 ### Example
 
