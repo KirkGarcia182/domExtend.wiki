@@ -14,12 +14,12 @@ adds a new class or classes to the element.
 ### Syntax
 
 ```javascript
-element.addClass(classes);
+element.addClass(classNames);
 ```
 
 ### Parameters
 
-classes - A `String` containing the class or classes you want to add to the element, classes should be separated by a white space
+classNames- A `String` containing the class or classes you want to add to the element, classes should be separated by a white space
 
 ### Return Value
 
