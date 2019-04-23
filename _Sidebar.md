@@ -30,4 +30,5 @@
   * [qs](https://github.com/KirkGarcia182/domExt/wiki/Elements-API-Reference#qs)
   * [qsa](https://github.com/KirkGarcia182/domExt/wiki/Elements-API-Reference#qsa)
 * [HTMLCollection & NodeList API Reference](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-API-Reference)
-  * [css](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist---css()-API)
+  * [addClass](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-addClass()-API)
+  * [css](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-css()-API)
