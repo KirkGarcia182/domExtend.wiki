@@ -2,7 +2,7 @@
 
 ### Description
 
-These list of API is for manipulating elements within a `HTMLCollection` and `NodeList`.
+A set of API's whose main purpose is to help you manipulate a collection of HTML Elements namely `HTMLCollection` and `NodeList`.
 
   * [addClass](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-addClass())
   * [append](https://github.com/KirkGarcia182/domExt/wiki/%23-HTMLCollection-and-Nodelist-append())
