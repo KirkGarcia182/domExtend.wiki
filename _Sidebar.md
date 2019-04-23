@@ -42,4 +42,4 @@
   * [prependTo](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-prependTo())
   * [removeAttr](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-removeAttr())
   * [removeClass](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-removeClass())
-  * [show]()
+  * [show](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-show())
