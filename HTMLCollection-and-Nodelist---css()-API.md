@@ -1,5 +1,4 @@
 # HTMLCollection and Nodelist - css() API
-##
 ## css()
 
 ### Description
