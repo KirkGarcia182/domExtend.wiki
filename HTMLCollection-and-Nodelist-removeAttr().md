@@ -12,7 +12,7 @@ collection.removeAttr(attributeNames);
 
 ### Parameters
 
-attributeNames - A String containing the name or names of the attributes you want to remove, separated by a white-space
+attributeNames - A `String` containing the name or names of the attributes you want to remove, separated by a white-space
 
 ### Return Value
 
