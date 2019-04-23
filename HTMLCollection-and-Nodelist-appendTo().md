@@ -14,11 +14,15 @@ collection.appendTo(node, clone);
 
 node - A `Node` where the elements within the collection will be inserted to
 
-clone **_(Optional)_** - A `Boolean` that will determine whether the inserted elements shall be cloned in order to preserve the elements current position. Note: The default value is `false` meaning it will not clone the elements within the collection and thus will **transfer** all the elements within the collection to the new element.
+clone **_(Optional)_** - A `Boolean` that will determine whether the inserted elements shall be cloned in order to preserve the elements current position.
+
+**Note**: The default value is `false` meaning it will not clone the elements within the collection and thus will **transfer** all the elements within the collection to the new element, which means that the collection's number of elements will now be doubled.
 
 ### Return Value
 
 The collection you just manipulated so you can chain these methods.
+
+**Note**: when the clone parameter is set to `true` the number of elements within the collection will be doubled so be careful while method chaining.
 
 ### Example
 
