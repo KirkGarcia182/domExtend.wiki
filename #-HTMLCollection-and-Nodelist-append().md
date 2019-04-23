@@ -2,7 +2,7 @@
 
 ### Description
 
-Inserts an element after the last childNode for each of the collection. The inserted element is automatically [cloned](https://developer.mozilla.org/en-US/docs/Web/API/Node/cloneNode) so that all the elements within the collection will each have the inserted element as a part of their childNodes.
+Inserts an element after the last childNode for each of the elements within the collection. The inserted element is automatically [cloned](https://developer.mozilla.org/en-US/docs/Web/API/Node/cloneNode) so that all the elements within the collection will each have the inserted element as a part of their childNodes.
 
 ### Syntax
 
