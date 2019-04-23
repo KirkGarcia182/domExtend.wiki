@@ -57,7 +57,7 @@ The collection you just manipulated so you can chain these methods.
 
 		console.log(menuList2);
 		/* Result
-			<ul id='menuList1'>
+			<ul id='menuList2'>
 				<li><a class='menuLink'>Menu 1</a></li>
 				<li><a class='menuLink'>Menu 2</a></li>
 				<li><a class='menuLink'>Menu 3</a></li>
