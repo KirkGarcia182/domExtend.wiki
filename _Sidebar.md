@@ -33,4 +33,5 @@
   * [addClass](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-addClass())
   * [append](https://github.com/KirkGarcia182/domExt/wiki/%23-HTMLCollection-and-Nodelist-append())
   * [appendTo](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-appendTo())
+  * [attr](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-attr())
   * [css](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-css())
