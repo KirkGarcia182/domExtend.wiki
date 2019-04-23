@@ -7,7 +7,7 @@ Inserts an element before the first childNode for each of the elements within th
 ### Syntax
 
 ```javascript
-collection.append(...elements);
+collection.prepend(...elements);
 ```
 
 ### Parameters
