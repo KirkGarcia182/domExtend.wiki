@@ -39,3 +39,4 @@
   * [hide](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-hide())
   * [on](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-on())
   * [prepend](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-prepend())
+  * [prependTo](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-prependTo())
