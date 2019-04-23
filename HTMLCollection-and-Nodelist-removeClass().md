@@ -50,7 +50,7 @@ The collection you just manipulated so you can chain these methods.
 			<li><a class='menuLink class1 class2 class3'>Menu 3</a></li>
 		*/
 
-		collection.removeClass('class1 class 3');
+		collection.removeClass('class1 class3');
 		console.log(collection);
 		/* Result
 			<li><a class='menuLink class2'>Menu 1</a></li>
