@@ -37,3 +37,4 @@
   * [changeClass](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-changeClass())
   * [css](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-css())
   * [hide](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-hide())
+  * [on](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-on())
