@@ -1,4 +1,3 @@
-# HTMLCollection and Nodelist - addClass() API
 ## addClass()
 
 ### Description
