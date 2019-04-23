@@ -29,4 +29,4 @@
   * [trigger](https://github.com/KirkGarcia182/domExt/wiki/Elements-API-Reference#trigger)
   * [qs](https://github.com/KirkGarcia182/domExt/wiki/Elements-API-Reference#qs)
   * [qsa](https://github.com/KirkGarcia182/domExt/wiki/Elements-API-Reference#qsa)
-* [HTMLCollection & NodeList API Reference]()
+* [HTMLCollection & NodeList API Reference](https://github.com/KirkGarcia182/domExt/wiki/HTMLCollection-and-Nodelist-API-Reference)
