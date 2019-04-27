@@ -37,18 +37,21 @@ Example:
 
 ```
 
+##
 ## ce()
 
 ### Description
 
 Is a shortcut to [createElement()](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)
 
+##
 ## cdf()
 
 ### Description
 
 Is a shortcut to [createDocumentFragment()](https://developer.mozilla.org/en-US/docs/Web/API/Document/createDocumentFragment)
 
+##
 ## ct()
 
 ### Description
@@ -61,24 +64,28 @@ Creates a HTMLTemplateElement sets it's innerHTML and returns it. Note that text
 $.ct(text);
 ```
 
+##
 ## byClass()
 
 ### Description
 
 Is a shortcut to [getElementsByClassName()](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementsByClassName).
 
+##
 ## byId()
 
 ### Description
 
 Is a shortcut to [getElementById()](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById)
 
+##
 ## qs()
 
 ### Description
 
 Is a shortcut to [querySelector()](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector).
 
+##
 ## qsa()
 
 ### Description
