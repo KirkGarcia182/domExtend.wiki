@@ -56,12 +56,34 @@ Is a shortcut to [createDocumentFragment()](https://developer.mozilla.org/en-US/
 
 ### Description
 
-Creates a HTMLTemplateElement sets it's innerHTML and returns it. Note that text passed should be a [Template Literal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) for it to work. The purpose for this is that when making webcomponents there is no highlighting inside a template literal so in order to have a highlight in your template literals you need to use this method/function and install Inline HTML in your VSCODE editor.
+Creates a HTMLTemplateElement sets it's innerHTML and returns it. Note that text passed should be a [Template Literal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) for it to work. To have a highlight in your template literals in VSCODE you will need to install [Inline HTML](https://marketplace.visualstudio.com/items?itemName=pushqrdx.inline-html)
 
 ### Syntax
 
 ```javascript
-$.ct(text);
+$.ct /*html*/`
+   template
+`;
+```
+
+### Return Value
+
+A template with the same html mark up as the template literal you passed in the parameter
+
+### Example
+
+```javascript
+$.ct /*html*/`
+   <style>
+      #app{
+         width: 100%;
+         height: 100%;
+         background-color: pink;
+      }
+   </style>
+
+   <div id='app'></div>
+`;
 ```
 
 ##
