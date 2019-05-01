@@ -2,6 +2,7 @@
 * [Document API Reference](https://github.com/KirkGarcia182/domExt/wiki/Document-API)
   * [ce](https://github.com/KirkGarcia182/domExt/wiki/Document-API#ce)
   * [cdf](https://github.com/KirkGarcia182/domExt/wiki/Document-API#cdf)
+  * [ct](https://github.com/KirkGarcia182/domExtend/wiki/Document-API#ct)
   * [byClass](https://github.com/KirkGarcia182/domExt/wiki/Document-API#byclass)
   * [byId](https://github.com/KirkGarcia182/domExt/wiki/Document-API#byid)
   * [qs](https://github.com/KirkGarcia182/domExt/wiki/Document-API#qs)
