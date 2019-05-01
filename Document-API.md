@@ -60,7 +60,7 @@ Creates a HTMLTemplateElement sets it's innerHTML and returns it. Note that text
 
 ### Syntax
 
-```javascript
+```html
 $.ct /*html*/`
    template
 `;
@@ -72,7 +72,7 @@ A template with the same html mark up as the template literal you passed in the 
 
 ### Example
 
-```javascript
+```html
 $.ct /*html*/`
    <style>
       #app{
