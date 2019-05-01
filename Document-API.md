@@ -86,11 +86,17 @@ $.ct /*html*/`
 `;
 ```
 
+##
 ## de()
 
 ### Description
 
 Is a short-cut to get the [documentElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/documentElement)
+
+### Syntax
+```javascript
+$.de();
+```
 
 ##
 ## byClass()
